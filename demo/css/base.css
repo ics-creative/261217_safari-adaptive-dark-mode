@@ -78,7 +78,6 @@ img {
 }
 
 input, select, button { font: inherit; }
-[hidden] { display: none !important; }
 
 :focus-visible {
   outline: var(--focus-width) solid var(--color_wine);

@@ -6,7 +6,7 @@ ICS MEDIAの記事「ウェブサイトを自動でダークモードに。Safar
 
 - [Safariの適応型ダークモード](demo/index.html)（`color-scheme` の指定なし）
 - [自作のダークモード](demo/dark.html)（`prefers-color-scheme` に応じてCSSで配色を切り替え）
-- [ライトモード固定](demo/light.html)（`color-scheme` に `only light` を指定）
+- [ライトモード固定](demo/light.html)（`color-scheme` に `light only` を指定）
 
 ## 画像の出典
 
