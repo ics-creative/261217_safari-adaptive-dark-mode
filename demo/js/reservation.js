@@ -11,22 +11,18 @@ function validate(field) {
     message = "Enter a complete email address, such as alex@example.com.";
   }
 
-  const error = document.getElementById(field.getAttribute("aria-describedby"));
+  const error = field.closest(".field").querySelector(".field-error");
   error.textContent = message;
   error.hidden = !message;
 
-  if (message) {
-    field.setAttribute("aria-invalid", "true");
-  } else {
-    field.removeAttribute("aria-invalid");
-  }
+  field.classList.toggle("is-invalid", Boolean(message));
 
   return !message;
 }
 
 form.addEventListener("input", (event) => {
   const field = event.target;
-  if (field.getAttribute("aria-invalid") === "true") {
+  if (field.classList.contains("is-invalid")) {
     validate(field);
   }
 });
