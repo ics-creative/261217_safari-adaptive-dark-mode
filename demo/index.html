@@ -23,16 +23,16 @@
   </header>
 
   <main>
-    <section class="hero" id="home">
+    <section class="hero-section" id="home">
       <img class="hero-photo" src="./images/261217_adaptive-dark-mode_mv.avif" width="1920" height="1280" alt="">
       <div class="container">
         <h1>A place to linger.</h1>
       </div>
     </section>
 
-    <section class="about container" id="about">
+    <section class="about-section container" id="about">
       <h2>About</h2>
-      <p>Bistro Oak is a neighborhood bistro serving seasonal plates and wines by the glass. Our menus change with what’s at the market, with familiar favorites like roast chicken, pepper steak and fruit tarts.</p>
+      <p>Bistro Oak is a neighborhood bistro serving seasonal plates and wines by the glass. Each Saturday morning, we take a walk through the market to see what’s in season. In spring, we might serve our roast chicken with tender peas and a handful of fresh mint. Come autumn, we tuck wild mushrooms into the roasting pan and save the ripest pears for the afternoon’s tart. A few favorites, like our steak au poivre, stay on the menu all year.</p>
       <p>Come for a long weekend lunch or settle in for a few courses at supper.</p>
       <div class="hours">
         <h3>Opening hours</h3>
@@ -45,7 +45,7 @@
       <img class="owner-signature" src="./images/camille-laurent-signature.svg" width="731" height="115" alt="Camille Laurent, owner">
     </section>
 
-    <section class="menus" id="menus">
+    <section class="menus-section" id="menus">
       <div class="container">
         <h2>The menus</h2>
         <div class="menu-list">
@@ -68,7 +68,7 @@
       </div>
     </section>
 
-    <section class="container" id="regular-menu">
+    <section class="regular-menu-section container" id="regular-menu">
       <figure class="regular-menu">
         <img src="./images/regular-menu.png" width="1040" height="1152" alt="Bistro Oak à la carte menu">
         <figcaption class="visually-hidden">
@@ -79,7 +79,7 @@
       </figure>
     </section>
 
-    <section class="container" id="gallery">
+    <section class="gallery-section container" id="gallery">
       <h2>Gallery</h2>
       <div class="gallery-grid">
         <img src="./images/261217_adaptive-dark-mode_gallery-01.avif" width="1920" height="2712" loading="lazy" alt="">
@@ -91,7 +91,7 @@
       </div>
     </section>
 
-    <section class="booking" id="booking">
+    <section class="booking-section" id="booking">
       <div class="container">
         <h2>Book a table</h2>
 
@@ -151,21 +151,8 @@
             <p class="field-error" hidden></p>
           </div>
 
-          <button type="submit" disabled>Review reservation</button>
+          <button type="submit" disabled>Book a table</button>
         </form>
-
-        <section class="reservation-review" id="reservation-review" hidden>
-          <h3 id="review-title" tabindex="-1">Reservation details</h3>
-          <dl>
-            <div><dt>Menu</dt><dd data-review="menu"></dd></div>
-            <div><dt>Guests</dt><dd data-review="guests"></dd></div>
-            <div><dt>Date</dt><dd data-review="date"></dd></div>
-            <div><dt>Time</dt><dd data-review="time"></dd></div>
-            <div><dt>Full name</dt><dd data-review="fullName"></dd></div>
-            <div><dt>Email address</dt><dd data-review="email"></dd></div>
-          </dl>
-          <button type="button" id="edit-details">Edit details</button>
-        </section>
       </div>
     </section>
   </main>

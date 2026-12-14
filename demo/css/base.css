@@ -1,46 +1,41 @@
 :root {
-  --ink: #222;
-  --paper: #fcf7ee;
-  --header-ink: #dad5cc; /* difference against --paper yields #222 */
-  --cream: #f6ede0;
-  --wine: #5a2933;
-  --footer: #49212b;
-  --footer-text: var(--paper);
-  --marble: transparent;
-  --menu-paper: transparent;
-  --signature-filter: none;
-  --border: #9c877b;
-  --error: #9a2e31;
-  --error-surface: #fff2ef;
+  --color_ink: #222;
+  --color_paper: #fcf7ee;
+  --color_header-ink: #dad5cc; /* --color_paper の上で difference を適用すると #222 になる色 */
+  --color_cream: #f6ede0;
+  --color_wine: #5a2933;
+  --color_footer: #49212b;
+  --color_footer-text: var(--color_paper);
+  --color_marble: transparent;
+  --color_menu-paper: transparent;
+  --color_border: #9c877b;
+  --color_error: #9a2e31;
+  --color_error-surface: #fff2ef;
 
-  --serif: Georgia, "Times New Roman", serif;
-  --display: clamp(3rem, 9vw, 7rem);
-  --heading: 1.875rem;
-  --heading-wide: 2.625rem;
-  --subheading: 1.375rem;
-  --body-text: 1.125rem;
-  --small-text: 1rem;
+  --font_serif: Georgia, "Times New Roman", serif;
+  --font-size_display: clamp(3rem, 9vw, 7rem);
+  --font-size_heading: 2.625rem;
+  --font-size_subheading: 1.375rem;
+  --font-size_body: 1.125rem;
   --line-height: 1.5;
   --heading-line-height: 1.1;
 
   --content-width: 1080px;
   --header-row: 64px;
-  --header-offset: 104px;
-  --header-offset-wide: 72px;
-  --text-width: 500px;
+  --header-offset: 72px;
   --signature-width: 240px;
   --regular-menu-width: 520px;
   --hero-height: clamp(256px, 54vw, 528px);
   --hero-fade: 40%;
+  --signature-filter: none;
   --photo-ratio: 4 / 3;
   --tile-size: 300px;
   --inset: clamp(16px, 4vw, 32px);
   --section-gap: clamp(32px, 5vw, 64px);
   --heading-gap: 20px;
-  --subheading-gap: 12px;
   --space: 16px;
+  --space-md: 12px;
   --space-sm: 8px;
-  --field-padding: 12px;
   --stroke: 1px;
   --radius: 4px;
   --focus-width: 2px;
@@ -58,10 +53,10 @@ html {
 }
 
 body {
-  background: var(--paper);
-  color: var(--ink);
-  font-family: var(--serif);
-  font-size: var(--body-text);
+  background: var(--color_paper);
+  color: var(--color_ink);
+  font-family: var(--font_serif);
+  font-size: var(--font-size_body);
   line-height: var(--line-height);
 }
 
@@ -69,9 +64,9 @@ h1, h2, h3 { line-height: var(--heading-line-height); }
 
 h2 {
   margin-bottom: var(--heading-gap);
-  font-size: var(--heading);
+  font-size: var(--font-size_heading);
 }
-h3 { font-size: var(--subheading); }
+h3 { font-size: var(--font-size_subheading); }
 
 img {
   display: block;
@@ -83,7 +78,7 @@ input, select, button { font: inherit; }
 [hidden] { display: none !important; }
 
 :focus-visible {
-  outline: var(--focus-width) solid var(--wine);
+  outline: var(--focus-width) solid var(--color_wine);
   outline-offset: var(--focus-width);
 }
 
@@ -103,17 +98,17 @@ input, select, button { font: inherit; }
 
 @media (prefers-color-scheme: dark) {
   :root.dark-theme {
-    --paper: #30373c;
-    --ink: #f6ede0;
-    --cream: #384248;
-    --wine: #edb1b9;
-    --header-ink: #fffaf3;
-    --footer-text: var(--ink);
-    --border: #bec7cb;
-    --error: #ffaaa3;
-    --error-surface: #412427;
-    --marble: var(--cream);
-    --menu-paper: #d9cec1;
+    --color_paper: #30373c;
+    --color_ink: #f6ede0;
+    --color_cream: #384248;
+    --color_wine: #edb1b9;
+    --color_header-ink: #fffaf3;
+    --color_footer-text: var(--color_ink);
+    --color_border: #bec7cb;
+    --color_error: #ffaaa3;
+    --color_error-surface: #412427;
+    --color_marble: var(--color_cream);
+    --color_menu-paper: #d9cec1;
     --signature-filter: brightness(0) invert(90%);
     --hero-fade: 60%;
   }
