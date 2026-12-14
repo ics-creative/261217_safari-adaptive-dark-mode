@@ -3,14 +3,17 @@
   --color_paper: #fcf7ee;
   --color_header-ink: #dad5cc; /* --color_paper の上で difference を適用すると #222 になる色 */
   --color_cream: #f6ede0;
+  --color_notice-text: #101719;
+  --color_notice-success: #a8ebbf;
+  --color_notice-error: #ffbdb8;
   --color_wine: #5a2933;
+  --color_button: var(--color_wine);
+  --color_button-text: var(--color_paper);
   --color_footer: #49212b;
   --color_footer-text: var(--color_paper);
   --color_marble: transparent;
   --color_menu-paper: transparent;
   --color_border: #9c877b;
-  --color_error: #9a2e31;
-  --color_error-surface: #fff2ef;
 
   --font_serif: Georgia, "Times New Roman", serif;
   --font-size_display: clamp(3rem, 9vw, 7rem);
@@ -102,11 +105,11 @@ input, select, button { font: inherit; }
     --color_ink: #f6ede0;
     --color_cream: #384248;
     --color_wine: #edb1b9;
+    --color_button: #f1d9aa;
+    --color_button-text: #202c36;
     --color_header-ink: #fffaf3;
     --color_footer-text: var(--color_ink);
     --color_border: #bec7cb;
-    --color_error: #ffaaa3;
-    --color_error-surface: #412427;
     --color_marble: var(--color_cream);
     --color_menu-paper: #d9cec1;
     --signature-filter: brightness(0) invert(90%);

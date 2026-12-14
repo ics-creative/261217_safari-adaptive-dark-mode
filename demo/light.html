@@ -97,7 +97,7 @@
       <div class="container">
         <h2>Book a table</h2>
 
-        <form class="booking-form" id="reservation-form">
+        <form class="booking-form" id="reservation-form" novalidate>
           <div class="field-row">
             <div class="field">
               <label for="menu">Menu</label>
@@ -120,40 +120,12 @@
             </div>
           </div>
 
-          <div class="field-row">
-            <div class="field">
-              <label for="date">Date</label>
-              <select id="date" name="date" required data-required-message="Choose a date.">
-                <option value="">Select a date</option>
-                <option value="2026-12-19">Sat, Dec 19</option>
-                <option value="2026-12-20">Sun, Dec 20</option>
-              </select>
-              <p class="field-error" hidden></p>
-            </div>
-            <div class="field">
-              <label for="time">Time</label>
-              <select id="time" name="time" required data-required-message="Choose a time.">
-                <option value="">Select a time</option>
-                <option value="12:00">12:00</option>
-                <option value="13:30">13:30</option>
-                <option value="18:00">18:00</option>
-              </select>
-              <p class="field-error" hidden></p>
-            </div>
-          </div>
-
           <div class="field">
             <label for="full-name">Full name</label>
-            <input id="full-name" name="fullName" autocomplete="name" required data-required-message="Enter your full name.">
-            <p class="field-error" hidden></p>
-          </div>
-          <div class="field">
-            <label for="email">Email address</label>
-            <input id="email" name="email" type="email" autocomplete="email" required data-required-message="Enter your email address.">
-            <p class="field-error" hidden></p>
+            <input id="full-name" name="fullName" autocomplete="name" required>
           </div>
 
-          <button type="submit" disabled>Book a table</button>
+          <button type="submit">Book a table</button>
         </form>
       </div>
     </section>

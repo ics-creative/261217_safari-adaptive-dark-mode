@@ -164,20 +164,48 @@ main {
     padding: var(--space-md);
     background: var(--color_paper);
     color: var(--color_ink);
+  }
 
-    &.is-invalid {
-      border-color: var(--color_error);
-      background: var(--color_error-surface);
-    }
+  select {
+    appearance: none;
+    padding-right: calc(var(--space) * 2);
+    background-image: linear-gradient(45deg, transparent 50%, currentColor 50%),
+      linear-gradient(-45deg, transparent 50%, currentColor 50%);
+    background-position: right 17px center, right 12px center;
+    background-size: 5px 5px;
+    background-repeat: no-repeat;
   }
 
   button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
     padding: var(--space-sm);
-    border-color: var(--color_wine);
-    background: var(--color_wine);
-    color: var(--color_paper);
+    border-color: var(--color_button);
+    background: var(--color_button);
+    color: var(--color_button-text);
+    cursor: pointer;
 
-    &:enabled { cursor: pointer; }
+    &::before, &::after {
+      content: "";
+      order: 1;
+      position: relative;
+      top: 3px;
+      height: var(--stroke);
+      background: currentColor;
+    }
+
+    &::before {
+      width: 24px;
+      margin-left: var(--space-md);
+    }
+
+    &::after {
+      width: var(--space-sm);
+      margin-left: calc(-1 * var(--space-sm));
+      transform-origin: right bottom;
+      transform: rotate(40deg);
+    }
   }
 
   .booking-form {
@@ -185,6 +213,16 @@ main {
     gap: var(--space);
 
     > button { margin-top: var(--space-sm); }
+
+    .booking-notice {
+      padding: var(--space);
+      border-radius: var(--radius);
+      color: var(--color_notice-text);
+      background-color: var(--color_notice-success);
+      text-align: center;
+
+      &.is-error { background-color: var(--color_notice-error); }
+    }
   }
 
   .field-row, .field {
@@ -201,8 +239,6 @@ main {
     min-width: 0;
 
     label { font-weight: bold; }
-
-    .field-error { color: var(--color_error); }
   }
 }
 
