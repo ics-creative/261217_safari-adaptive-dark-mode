@@ -1,0 +1,106 @@
+:root {
+  --ink: #222;
+  --paper: #fcf7ee;
+  --header-ink: #dad5cc; /* difference against --paper yields #222 */
+  --cream: #f6ede0;
+  --wine: #5a2933;
+  --footer: #49212b;
+  --footer-text: var(--paper);
+  --marble: transparent;
+  --menu-paper: transparent;
+  --signature-filter: none;
+  --border: #9c877b;
+  --error: #9a2e31;
+  --error-surface: #fff2ef;
+
+  --serif: Georgia, "Times New Roman", serif;
+  --display: clamp(3rem, 9vw, 7rem);
+  --heading: 1.875rem;
+  --heading-wide: 2.625rem;
+  --subheading: 1.375rem;
+  --body-text: 1.125rem;
+  --small-text: 1rem;
+  --line-height: 1.5;
+  --heading-line-height: 1.1;
+
+  --content-width: 1080px;
+  --header-row: 64px;
+  --header-offset: 104px;
+  --header-offset-wide: 72px;
+  --text-width: 500px;
+  --signature-width: 240px;
+  --regular-menu-width: 520px;
+  --hero-height: clamp(256px, 54vw, 528px);
+  --hero-fade: 40%;
+  --photo-ratio: 4 / 3;
+  --tile-size: 300px;
+  --inset: clamp(16px, 4vw, 32px);
+  --section-gap: clamp(32px, 5vw, 64px);
+  --heading-gap: 20px;
+  --subheading-gap: 12px;
+  --space: 16px;
+  --space-sm: 8px;
+  --field-padding: 12px;
+  --stroke: 1px;
+  --radius: 4px;
+  --focus-width: 2px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: var(--body-text);
+  line-height: var(--line-height);
+}
+
+h1, h2, h3 { line-height: var(--heading-line-height); }
+
+h2 {
+  margin-block-end: var(--heading-gap);
+  font-size: var(--heading);
+}
+h3 { font-size: var(--subheading); }
+
+img {
+  display: block;
+  width: 100%;
+}
+
+input, select, button { font: inherit; }
+[hidden] { display: none !important; }
+
+:focus-visible {
+  outline: var(--focus-width) solid var(--wine);
+  outline-offset: var(--focus-width);
+}
+
+.container {
+  width: calc(100% - 2 * var(--inset));
+  max-width: var(--content-width);
+  margin-inline: auto;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root.auto-theme {
+    --paper: #30373c;
+    --ink: #f6ede0;
+    --cream: #384248;
+    --wine: #edb1b9;
+    --header-ink: #fffaf3;
+    --footer-text: var(--ink);
+    --border: #bec7cb;
+    --error: #ffaaa3;
+    --error-surface: #412427;
+    --marble: var(--cream);
+    --menu-paper: #d9cec1;
+    --signature-filter: brightness(0) invert(90%);
+    --hero-fade: 60%;
+  }
+}

@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="color-scheme" content="only light">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bistro Oak | Reservations</title>
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/style.css">
+  <script src="./js/reservation.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#home">Bistro Oak</a>
+    </div>
+  </header>
+  <nav class="site-nav container" aria-label="Main navigation">
+    <a href="#about">About</a>
+    <a href="#menus">Menus</a>
+    <a href="#regular-menu">À la carte</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#booking">Book</a>
+  </nav>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-photo" src="./images/261217_adaptive-dark-mode_mv.avif" width="1920" height="1280" alt="">
+      <div class="container">
+        <h1 id="hero-title">A place to linger.</h1>
+      </div>
+    </section>
+
+    <section class="about container" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>Bistro Oak is a neighborhood bistro serving seasonal plates and wines by the glass. Our menus change with what’s at the market, with familiar favorites like roast chicken, pepper steak and fruit tarts.</p>
+      <p>Come for a long weekend lunch or settle in for a few courses at supper.</p>
+      <div class="hours">
+        <h3>Opening hours</h3>
+        <p>Saturday and Sunday</p>
+        <dl>
+          <div><dt>Lunch</dt><dd><time datetime="12:00">12:00</time>–<time datetime="14:30">14:30</time></dd></div>
+          <div><dt>Dinner</dt><dd><time datetime="18:00">18:00</time>–<time datetime="21:30">21:30</time></dd></div>
+        </dl>
+      </div>
+      <img class="owner-signature" src="./images/camille-laurent-signature.svg" width="731" height="115" alt="Camille Laurent, owner">
+    </section>
+
+    <section class="menus" id="menus" aria-labelledby="menus-title">
+      <div class="container">
+        <h2 id="menus-title">The menus</h2>
+        <div class="menu-list">
+          <article class="menu-card">
+            <h3>Lunch Menu</h3>
+            <strong>¥3,200</strong>
+            <p>Three courses with roast chicken and lemon tart.</p>
+          </article>
+          <article class="menu-card">
+            <h3>Market Menu</h3>
+            <strong>¥5,400</strong>
+            <p>Five courses with roast fish and pear tart.</p>
+          </article>
+          <article class="menu-card">
+            <h3>Supper Menu</h3>
+            <strong>¥7,200</strong>
+            <p>Six courses with pepper steak and apple tart.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container" id="regular-menu" aria-label="Regular menu">
+      <figure class="regular-menu">
+        <img src="./images/regular-menu.png" width="1040" height="1152" alt="Bistro Oak à la carte menu" aria-describedby="regular-menu-description">
+        <figcaption id="regular-menu-description" hidden>
+          Starters: Leek vinaigrette ¥800, Country pâté ¥1,100.
+          Mains: Roast chicken ¥2,200, Market fish ¥2,500, Steak au poivre ¥2,800.
+          Desserts: Lemon tart ¥750, Pear tart ¥800.
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="container" id="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title">Gallery</h2>
+      <div class="gallery-grid">
+        <img src="./images/261217_adaptive-dark-mode_gallery-01.avif" width="1920" height="2712" loading="lazy" alt="">
+        <img src="./images/261217_adaptive-dark-mode_gallery-02.avif" width="1920" height="2880" loading="lazy" alt="">
+        <img src="./images/261217_adaptive-dark-mode_gallery-03.avif" width="1920" height="2827" loading="lazy" alt="">
+        <img src="./images/261217_adaptive-dark-mode_gallery-04.avif" width="1920" height="1280" loading="lazy" alt="">
+        <img src="./images/261217_adaptive-dark-mode_gallery-05.avif" width="1920" height="2400" loading="lazy" alt="">
+        <img src="./images/261217_adaptive-dark-mode_gallery-06.avif" width="1920" height="2400" loading="lazy" alt="">
+      </div>
+    </section>
+
+    <section class="booking" id="booking" aria-labelledby="booking-title">
+      <div class="container">
+        <h2 id="booking-title">Book a table</h2>
+
+        <form class="booking-form" id="reservation-form">
+          <div class="field-row">
+            <div class="field">
+              <label for="menu">Menu</label>
+              <select id="menu" name="menu">
+                <option value="lunch">Lunch</option>
+                <option value="market">Market</option>
+                <option value="supper">Supper</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="guests">Guests</label>
+              <select id="guests" name="guests">
+                <option value="1">1</option>
+                <option value="2" selected>2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="date">Date</label>
+              <select id="date" name="date" required aria-describedby="date-error" data-required-message="Choose a date.">
+                <option value="">Select a date</option>
+                <option value="2026-12-19">Sat, Dec 19</option>
+                <option value="2026-12-20">Sun, Dec 20</option>
+              </select>
+              <p class="field-error" id="date-error" hidden></p>
+            </div>
+            <div class="field">
+              <label for="time">Time</label>
+              <select id="time" name="time" required aria-describedby="time-error" data-required-message="Choose a time.">
+                <option value="">Select a time</option>
+                <option value="12:00">12:00</option>
+                <option value="13:30">13:30</option>
+                <option value="18:00">18:00</option>
+              </select>
+              <p class="field-error" id="time-error" hidden></p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" autocomplete="name" required aria-describedby="name-error" data-required-message="Enter your full name.">
+            <p class="field-error" id="name-error" hidden></p>
+          </div>
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error" data-required-message="Enter your email address.">
+            <p class="field-error" id="email-error" hidden></p>
+          </div>
+
+          <button type="submit" disabled>Review reservation</button>
+        </form>
+
+        <section class="reservation-review" id="reservation-review" aria-labelledby="review-title" hidden>
+          <h3 id="review-title" tabindex="-1">Reservation details</h3>
+          <dl>
+            <div><dt>Menu</dt><dd data-review="menu"></dd></div>
+            <div><dt>Guests</dt><dd data-review="guests"></dd></div>
+            <div><dt>Date</dt><dd data-review="date"></dd></div>
+            <div><dt>Time</dt><dd data-review="time"></dd></div>
+            <div><dt>Full name</dt><dd data-review="fullName"></dd></div>
+            <div><dt>Email address</dt><dd data-review="email"></dd></div>
+          </dl>
+          <button type="button" id="edit-details">Edit details</button>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="container">Bistro Oak</p>
+  </footer>
+</body>
+</html>
