@@ -2,10 +2,9 @@ ICS MEDIAの記事「ウェブサイトを自動でダークモードに。Safar
 
 ## デモ一覧
 
-同じレストランの予約ページで、3つの配色設定による見え方の違いを比較できます。
+同じレストランの予約ページで、Safariの適応型ダークモードとライトモードの見え方を比較できます。
 
 - [Safariの適応型ダークモード](demo/index.html)（`color-scheme` の指定なし）
-- [自作のダークモード](demo/dark.html)（`prefers-color-scheme` に応じてCSSで配色を切り替え）
 - [ライトモード固定](demo/light.html)（`color-scheme` に `light only` を指定）
 
 ## 画像の出典

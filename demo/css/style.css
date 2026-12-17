@@ -99,14 +99,12 @@ main {
   .owner-signature {
     width: min(100%, var(--signature-width));
     margin-top: var(--heading-gap);
-    filter: var(--signature-filter);
   }
 }
 
 .menus-section {
   padding: calc(var(--inset) * 2) 0;
-  background: var(--color_marble) url("../images/menu-marble-tile.png") repeat;
-  background-blend-mode: multiply;
+  background: url("../images/menu-marble-tile.png") repeat;
   background-size: var(--tile-size) var(--tile-size);
 
   .menu-list {
@@ -132,7 +130,6 @@ main {
   .regular-menu {
     max-width: var(--regular-menu-width);
     margin-inline: auto;
-    background: var(--color_menu-paper);
   }
 }
 
@@ -181,9 +178,9 @@ main {
     justify-content: center;
     align-items: center;
     padding: var(--space-sm);
-    border-color: var(--color_button);
-    background: var(--color_button);
-    color: var(--color_button-text);
+    border-color: var(--color_wine);
+    background: var(--color_wine);
+    color: var(--color_paper);
     cursor: pointer;
 
     &::before, &::after {
@@ -245,7 +242,7 @@ main {
 .site-footer {
   padding: var(--space) 0;
   background: var(--color_footer);
-  color: var(--color_footer-text);
+  color: var(--color_paper);
   font-size: var(--font-size_subheading);
   font-weight: bold;
 }

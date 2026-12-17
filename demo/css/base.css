@@ -7,12 +7,7 @@
   --color_notice-success: #a8ebbf;
   --color_notice-error: #ffbdb8;
   --color_wine: #5a2933;
-  --color_button: var(--color_wine);
-  --color_button-text: var(--color_paper);
   --color_footer: #49212b;
-  --color_footer-text: var(--color_paper);
-  --color_marble: transparent;
-  --color_menu-paper: transparent;
   --color_border: #9c877b;
 
   --font_serif: Georgia, "Times New Roman", serif;
@@ -30,7 +25,6 @@
   --regular-menu-width: 520px;
   --hero-height: clamp(256px, 54vw, 528px);
   --hero-fade: 40%;
-  --signature-filter: none;
   --photo-ratio: 4 / 3;
   --tile-size: 300px;
   --inset: clamp(16px, 4vw, 32px);
@@ -96,22 +90,4 @@ input, select, button { font: inherit; }
   height: 1px;
   overflow: hidden;
   clip-path: inset(50%);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root.dark-theme {
-    --color_paper: #30373c;
-    --color_ink: #f6ede0;
-    --color_cream: #384248;
-    --color_wine: #edb1b9;
-    --color_button: #f1d9aa;
-    --color_button-text: #202c36;
-    --color_header-ink: #fffaf3;
-    --color_footer-text: var(--color_ink);
-    --color_border: #bec7cb;
-    --color_marble: var(--color_cream);
-    --color_menu-paper: #d9cec1;
-    --signature-filter: brightness(0) invert(90%);
-    --hero-fade: 60%;
-  }
 }
