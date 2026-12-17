@@ -1,4 +1,4 @@
-ICS MEDIAの記事「ウェブサイトを自動でダークモードに。Safariの『Adaptive Dark Mode』」で紹介しているデモのソースコードです。HTML / CSS / JavaScriptで作成しており、ビルドは不要です。
+ICS MEDIAの記事「まかすな危険？ Safariの適応型ダークモード」で紹介しているデモのソースコードです。HTML / CSS / JavaScriptで作成しており、ビルドは不要です。
 
 ## デモ一覧
 
